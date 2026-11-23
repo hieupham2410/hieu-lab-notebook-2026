@@ -12,3 +12,94 @@ body {
 }
 
 /* Add your code here */
+.navbar {
+  background-color: var(--pokemon-yellow);
+  padding: 1rem;
+}
+
+.brand-logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.loading {
+  color: var(--main-light-color);
+}
+
+.poke-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pokemonCard {
+  background-color: var(--main-light-color);
+  width: 240px;
+  padding: 1rem;
+  margin: 0.5rem;
+  text-align: center;
+  color: var(--main-color);
+  transition: background-color 0.2s;
+}
+
+.pokemonCard h2 {
+  font-size: 1.2rem;
+  margin: 0 0 1rem;
+}
+
+.pokemonCard img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+}
+
+.pokemonType {
+  display: inline-block;
+  padding: 0.5rem;
+  margin: 0.5rem 0.25rem;
+  font-size: 0.9rem;
+  color: var(--main-color);
+}
+
+.pokemonCard:hover {
+  background-color: var(--pokemon-yellow);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#pokemon-search {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 220px;
+}
+
+#pokemon-search:focus {
+  outline: 2px solid var(--main-color);
+}
+
+.no-results {
+  color: var(--main-light-color);
+  font-size: 1.2rem;
+  text-align: center;
+  width: 100%;
+}
